@@ -4,3 +4,9 @@
   color: white;
   font-family: "Arial";
 }
+#analyst-price-target-chart:hover {
+  font-size: 14px;
+  text-anchor: middle;
+  color: dodgerblue;
+  font-family: "Arial";
+}
